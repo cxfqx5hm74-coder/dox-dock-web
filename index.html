@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DOX DOCK — Složky aplikací pro macOS Dock | KeyONE STUDIO.DOX</title>
-  <meta name="description" content="Nativní macOS aplikace ve stylu iOS složek pro Dock. 24 jazyků EU, 3denní Pro trial zdarma, bez zásahu do SIP." />
+  <meta name="description" content="DOX DOCK — připravovaná macOS aplikace pro organizaci složek aplikací. Náhled produktu, prodej zatím není otevřen." />
   <style>
     :root { --bg: #0b1120; --surface: #111a2e; --border: rgba(148,163,184,.2); --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --accent-strong: #0ea5e9; }
     * { box-sizing: border-box; }
@@ -28,6 +28,11 @@
     .card h3 { margin: 0 0 8px; font-size: 16px; }
     .card p { margin: 0; color: var(--muted); font-size: 14px; }
     .pricing { margin-top: 56px; }
+    .teaser-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; max-width:650px; margin:24px auto 0; }
+    .teaser-grid figure { margin:0; text-align:center; }
+    .teaser-grid img { display:block; width:100%; max-width:310px; height:auto; margin:0 auto 8px; border-radius:14px; border:1px solid var(--border); }
+    .teaser-grid figcaption { color:var(--muted); font-size:14px; }
+    @media (max-width:560px) { .teaser-grid { grid-template-columns:1fr; } }
     .price-val { font-size: 28px; font-weight: 700; margin: 6px 0 4px; color: #fff; }
     .price-sub { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
     .highlight { border-color: rgba(56,189,248,.65); box-shadow: 0 0 0 1px rgba(56,189,248,.35); }
@@ -43,20 +48,21 @@
       <a href="index.html"><img src="assets/BrandLogo-Dark.png" alt="KeyONE STUDIO.DOX" /></a>
       <nav>
         <a href="#features">Funkce</a>
-        <a href="#pricing">Ceník</a>
+        <a href="#release">Stav vydání</a>
+        <a href="#teaser">Náhled / Preview</a>
         <a href="support.html">Podpora</a>
         <a href="privacy.html">Soukromí</a>
-        <a href="terms.html">Podmínky</a>
+        <a href="terms.html">Historické podmínky</a>
       </nav>
     </header>
 
     <section class="hero">
       <div>
-        <span class="badge">macOS 14.0+ • v2.5.0 • 24 jazyků EU</span>
-        <h1>Uspořádejte aplikace v macOS Docku jako složky na iOS.</h1>
-        <p class="lead"><strong>DOX DOCK</strong> je rychlá, nativní aplikace (Swift &amp; AppKit) bez zásahu do systému nebo SIP. Přetahujte aplikace, otevírejte složky ze všech stran obrazovky a udržte Dock dokonale přehledný.</p>
+        <span class="badge">Připravujeme vydání • macOS 14.0+</span>
+        <h1>Uspořádejte aplikace na Macu.</h1>
+        <p class="lead"><strong>DOX DOCK</strong> je připravovaná nativní aplikace pro organizaci aplikací do přehledných složek a rychlý přístup k oblíbeným nástrojům. Prodej a produkční stažení zatím nejsou otevřeny.</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#pricing">Vyzkoušet 3 dny zdarma</a>
+          <a class="btn btn-primary" href="#teaser">Prohlédnout náhled</a>
           <a class="btn btn-secondary" href="support.html">Kontakt a FAQ</a>
         </div>
       </div>
@@ -65,41 +71,37 @@
       </div>
     </section>
 
-    <section id="features">
-      <div class="grid">
-        <div class="card"><h3>iOS styl složek v Docku</h3><p>Rychlé přetahování <code>.app</code> balíčků, přeskupování v režimu úprav a samostatné ikony složek (Direct verze).</p></div>
-        <div class="card"><h3>Roztahování ze všech 4 stran</h3><p>Široké 20pt aktivní okraje vlevo, vpravo, nahoře i dole, včetně bočního panelu přichyceného k hraně monitoru.</p></div>
-        <div class="card"><h3>Chytré návrhy a složky</h3><p>Automaticky doporučí aplikace podle názvu složky (např. Sociální sítě, Programátor) i Naposledy / Nejčastěji používané.</p></div>
-        <div class="card"><h3>100% soukromí &amp; bezpečnost</h3><p>Žádná telemetrie, žádný sběr dat. Lokální uložení se zálohou <code>folders.json.bak</code>, Ed25519 licence a 24 jazyků EU.</p></div>
+    <section id="teaser" aria-label="Propagační náhledy / Promotional previews">
+      <h2>DOX DOCK · náhled / preview</h2>
+      <div class="teaser-grid">
+        <figure lang="cs">
+          <a href="assets/dox-dock-teaser-cz.webp"><img src="assets/dox-dock-teaser-cz.webp" width="864" height="1080" alt="DOX DOCK. Uspořádejte aplikace na Macu. Přehledné složky, oblíbené nástroje po ruce. Připravujeme vydání." /></a>
+          <figcaption>Český náhled</figcaption>
+        </figure>
+        <figure lang="en">
+          <a href="assets/dox-dock-teaser-en.webp"><img src="assets/dox-dock-teaser-en.webp" width="864" height="1080" alt="DOX DOCK. Organize your Mac apps. Clear, organized folders, your favorite tools within reach. Preparing for release." /></a>
+          <figcaption>English preview</figcaption>
+        </figure>
       </div>
     </section>
-
-    <section id="pricing" class="pricing">
-      <h2>Jednoduchý ceník (Free + DOX DOCK Pro)</h2>
-      <p style="color:var(--muted); margin-top:4px;">Každá instalace obsahuje <strong>3denní zkušební verzi Pro zdarma</strong>. Po skončení zůstanou vaše data v bezpečí ve verzi Free (až 2 složky).</p>
+    <section id="features">
       <div class="grid">
-        <div class="card">
-          <h3>Měsíční</h3>
-          <div class="price-val">69 Kč <span style="font-size:14px;font-weight:400;color:var(--muted)">/ měsíc</span></div>
-          <div class="price-sub">€2.99 / month • Kdykoli zrušitelné</div>
-          <a class="btn btn-secondary" style="width:100%" href="mailto:petr@keyone.cz?subject=Objedn%C3%A1vka%20DOX%20DOCK%20Pro%20M%C4%9Bs%C3%AD%C4%8Dn%C3%AD">Objednat licenci</a>
-        </div>
-        <div class="card highlight">
-          <h3>Roční — Nejoblíbenější</h3>
-          <div class="price-val">449 Kč <span style="font-size:14px;font-weight:400;color:var(--muted)">/ rok</span></div>
-          <div class="price-sub">€17.99 / year • Úspora 45 %</div>
-          <a class="btn btn-primary" style="width:100%" href="mailto:petr@keyone.cz?subject=Objedn%C3%A1vka%20DOX%20DOCK%20Pro%20Ro%C4%8Dn%C3%AD">Objednat roční licenci</a>
-        </div>
-        <div class="card">
-          <h3>Doživotní licence</h3>
-          <div class="price-val">899 Kč <span style="font-size:14px;font-weight:400;color:var(--muted)">jednorázově</span></div>
-          <div class="price-sub">€34.99 one-time • Včetně budoucích aktualizací</div>
-          <a class="btn btn-secondary" style="width:100%" href="mailto:petr@keyone.cz?subject=Objedn%C3%A1vka%20DOX%20DOCK%20Pro%20Lifetime">Koupit doživotně</a>
-        </div>
+        <div class="card"><h3>Přehledné složky</h3><p>Organizace aplikací a oblíbené nástroje po ruce.</p></div>
+        <div class="card"><h3>Nativní aplikace pro Mac</h3><p>Navržena pro rychlý přístup k aplikacím.</p></div>
+        <div class="card" lang="en"><h3>Organize your Mac apps</h3><p>Folders for your apps. Keep your favorite tools within reach.</p></div>
       </div>
-      <p style="font-size:13px; color:var(--muted); margin-top:16px;">
-        <strong>Distribution:</strong> DOX DOCK offers two strictly separated editions — the sandboxed <strong>Mac App Store</strong> edition (StoreKit 2 in-app purchase) and the <strong>Direct Web</strong> edition (Developer ID signed DMG with Ed25519 <code>DOXD2-…</code> license keys and independent Dock folder shortcuts).
-      </p>
+    </section>
+    <section id="release" class="pricing">
+      <h2>Stav vydání / Release status</h2>
+      <div class="card" lang="cs">
+        <h3>Připravujeme vydání</h3>
+        <p>Sestavení DOX DOCK 2.5.0 (18) bylo nahráno do App Store Connect a zpracováno. Připravujeme další testování a odeslání ke schválení. Aplikace zatím není v Mac App Storu dostupná; přímý webový prodej ani produkční stažení nejsou otevřeny.</p>
+      </div>
+      <div class="card" lang="en">
+        <h3>Preparing for release</h3>
+        <p>DOX DOCK 2.5.0 (18) has been uploaded to App Store Connect and processed. We are preparing further testing and review submission. The app is not yet available on the Mac App Store; direct web sales and production downloads are not open.</p>
+      </div>
+      <p><a class="btn btn-secondary" href="support.html">Dotazy / Support</a></p>
     </section>
 
     <footer>
@@ -107,7 +109,7 @@
       <div>
         <a href="support.html">Podpora / Support</a>
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms (EULA)</a>
+        <a href="terms.html">Historical terms</a>
         <a href="mailto:petr@keyone.cz">petr@keyone.cz</a>
       </div>
     </footer>
