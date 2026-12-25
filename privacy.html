@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zásady ochrany osobních údajů / Privacy Policy — DOX DOCK</title>
+  <style>
+    :root { --bg:#0b1120; --surface:#111a2e; --border:rgba(148,163,184,.2); --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .container { max-width:820px; margin:0 auto; padding:28px 20px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:32px; flex-wrap:wrap; gap:12px; }
+    header img { height:30px; }
+    a { color:var(--accent); }
+    li { color:var(--muted); margin-bottom:8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="index.html"><img src="assets/BrandLogo-Dark.png" alt="KeyONE STUDIO.DOX" /></a>
+      <div><a href="index.html">Domů</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms</a></div>
+    </header>
+    <h1>Privacy Policy / Zásady ochrany osobních údajů</h1>
+    <p style="color:var(--muted);">Poslední aktualizace / Last updated: <strong>2026-12-25</strong> • Správce: <strong>KeyONE STUDIO.DOX • Petr Petřík</strong> (<code>com.doxdock.app</code>) • Kontakt: <a href="mailto:petr@keyone.cz">petr@keyone.cz</a></p>
+
+    <h2>Česky (EU / GDPR)</h2>
+    <ol>
+      <li><strong>Žádný sběr osobních údajů ani telemetrie:</strong> DOX DOCK nesbírá, neukládá ani neodesílá na externí servery žádné osobní údaje, analytiku ani crash reporty.</li>
+      <li><strong>Lokální uložení dat:</strong> Složky (včetně zálohy <code>folders.json.bak</code>), nastavení vzhledu, jazyk a kryptograficky ověřený stav licence jsou uloženy výhradně lokálně v <code>~/Library/Application Support/DOX DOCK/</code> (datum zahájení zkušební doby v macOS Keychain).</li>
+      <li><strong>Mac App Store platby:</strong> Platby a předplatná zpracovává výhradně společnost Apple podle jejích zásad soukromí.</li>
+      <li><strong>Přímý prodej přes web:</strong> Fakturační údaje zpracovává příslušný platební poskytovatel. Aplikace ukládá a ověřuje pouze Ed25519 podepsaný licenční klíč <code>DOXD2-…</code>.</li>
+      <li><strong>Lokální skenování aplikací:</strong> Seznam nainstalovaných <code>.app</code> balíčků se čte pouze na disku za účelem zobrazení ikon, návrhů kategorií a spouštění aplikací.</li>
+    </ol>
+
+    <h2>English (GDPR &amp; App Store Guideline 5.1.1)</h2>
+    <ol>
+      <li><strong>Zero Tracking or Telemetry:</strong> DOX DOCK does not collect, track, sell, or transmit personal data, analytics, or diagnostics.</li>
+      <li><strong>Local Storage Only:</strong> All folders, preferences, automatic backups (<code>folders.json.bak</code>), and HMAC-verified license state stay strictly on your Mac. The trial start timestamp is anchored in macOS Keychain.</li>
+      <li><strong>Mac App Store Purchases:</strong> Processed exclusively by Apple under Apple’s Privacy Policy.</li>
+      <li><strong>Direct Web Licenses:</strong> Billing data is processed by the checkout provider; the app stores and verifies only the Ed25519-signed license key.</li>
+      <li><strong>Local App Discovery:</strong> Installed <code>.app</code> bundles are inspected locally only to render icons, provide smart category suggestions, and launch apps you select.</li>
+    </ol>
+  </div>
+</body>
+</html>
