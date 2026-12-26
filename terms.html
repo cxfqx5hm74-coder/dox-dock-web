@@ -9,7 +9,9 @@
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
     .container { max-width:820px; margin:0 auto; padding:28px 20px 64px; }
     header { display:flex; justify-content:space-between; align-items:center; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:32px; flex-wrap:wrap; gap:12px; }
-    header img { height:30px; }
+    .brand-plate { display:inline-flex; align-items:center; justify-content:center; background:#fff; border-radius:12px; padding:6px 12px; max-width:100%; }
+    .brand-plate img { display:block; width:168px; max-width:100%; height:auto; }
+    .brand-plate:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
     a { color:var(--accent); }
     li { color:var(--muted); margin-bottom:8px; }
   </style>
@@ -17,7 +19,7 @@
 <body>
   <div class="container">
     <header>
-      <a href="index.html"><img src="assets/BrandLogo-Dark.png" alt="KeyONE STUDIO.DOX" /></a>
+      <a class="brand-plate" href="index.html"><img src="assets/KeyONE-Wordmark-480.png" width="480" height="200" alt="KeyONE STUDIO.DOX" /></a>
       <div><a href="index.html">Domů</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></div>
     </header>
     <h1>Terms of Use (EULA) / Podmínky použití</h1>

@@ -11,8 +11,11 @@
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; background: radial-gradient(circle at top, #172554 0%, var(--bg) 52%); color: var(--text); line-height: 1.55; }
     .container { max-width: 1040px; margin: 0 auto; padding: 24px 20px 64px; }
     header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
-    header img { height: 34px; width: auto; }
-    nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-size: 14px; font-weight: 500; }
+    .brand-plate { display:inline-flex; align-items:center; justify-content:center; background:#fff; border-radius:12px; padding:6px 12px; max-width:100%; }
+    .brand-plate img { display:block; width:168px; max-width:100%; height:auto; }
+    .brand-plate:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    nav { display:flex; flex-wrap:wrap; gap:8px 18px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 0; font-size: 14px; font-weight: 500; }
     nav a:hover { color: var(--text); }
     .hero { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; align-items: center; padding: 56px 0 44px; }
     .hero-icon { width: 200px; height: 200px; border-radius: 44px; box-shadow: 0 28px 60px rgba(0,0,0,.55); display: block; margin: 0 auto; }
@@ -34,6 +37,9 @@
     .teaser-grid figcaption { color:var(--muted); font-size:14px; }
     @media (max-width:560px) { .teaser-grid { grid-template-columns:1fr; } }
     .price-val { font-size: 28px; font-weight: 700; margin: 6px 0 4px; color: #fff; }
+    .release-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .release-grid .card { min-width:0; }
+    @media (max-width:760px) { .release-grid { grid-template-columns:1fr; } }
     .price-sub { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
     .highlight { border-color: rgba(56,189,248,.65); box-shadow: 0 0 0 1px rgba(56,189,248,.35); }
     footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 13px; }
@@ -45,7 +51,7 @@
 <body>
   <div class="container">
     <header>
-      <a href="index.html"><img src="assets/BrandLogo-Dark.png" alt="KeyONE STUDIO.DOX" /></a>
+      <a class="brand-plate" href="index.html"><img src="assets/KeyONE-Wordmark-480.png" width="480" height="200" alt="KeyONE STUDIO.DOX" /></a>
       <nav>
         <a href="#features">Funkce</a>
         <a href="#release">Stav vydání</a>
@@ -93,13 +99,23 @@
     </section>
     <section id="release" class="pricing">
       <h2>Stav vydání / Release status</h2>
-      <div class="card" lang="cs">
-        <h3>Připravujeme vydání</h3>
-        <p>Sestavení DOX DOCK 2.5.0 (20) a jednorázový nákup Pro byly odeslány společnosti Apple ke schválení. Nyní čekáme na posouzení. Aplikace zatím není v Mac App Storu dostupná; přímý webový prodej ani produkční stažení nejsou otevřeny.</p>
-      </div>
-      <div class="card" lang="en">
-        <h3>Preparing for release</h3>
-        <p>DOX DOCK 2.5.0 (20) and its one-time Pro purchase have been submitted to Apple for review. We are now waiting for review. The app is not yet available on the Mac App Store; direct web sales and production downloads are not open.</p>
+      <div class="release-grid">
+        <div class="card" lang="cs">
+          <h3>Čekáme na posouzení Apple</h3>
+          <p>DOX DOCK 2.5.0 (20) a jednorázový nákup Pro byly odeslány společnosti Apple. Poslední známý stav: Waiting for Review (čeká na posouzení).</p>
+          <h3 style="margin-top:16px">Plánovaná česká cena Pro</h3>
+          <div class="price-val">299 Kč</div>
+          <div class="price-sub">Zaváděcí cena • následně 399 Kč • jednorázově, bez předplatného</div>
+          <p>Jde o plánovanou nabídku pro český trh. Skutečná cena a dostupnost budou potvrzeny při vydání; v jiných regionech se mohou lišit. Aplikace zatím není v Mac App Storu dostupná. Přímý webový prodej ani produkční stažení nejsou otevřeny.</p>
+        </div>
+        <div class="card" lang="en">
+          <h3>Waiting for Apple review</h3>
+          <p>DOX DOCK 2.5.0 (20) and its one-time Pro purchase have been submitted to Apple. Last known status: Waiting for Review.</p>
+          <h3 style="margin-top:16px">Planned Czech Pro pricing</h3>
+          <div class="price-val">CZK 299</div>
+          <div class="price-sub">Introductory price • then CZK 399 • one-time, no subscription</div>
+          <p>This is the planned Czech-market offer. Actual pricing and availability will be confirmed at release and may vary by region. The app is not yet available on the Mac App Store. Direct web sales and production downloads are not open.</p>
+        </div>
       </div>
       <p><a class="btn btn-secondary" href="support.html">Dotazy / Support</a></p>
     </section>
