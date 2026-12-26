@@ -18,28 +18,34 @@
   <div class="container">
     <header>
       <a href="index.html"><img src="assets/BrandLogo-Dark.png" alt="KeyONE STUDIO.DOX" /></a>
-      <div><a href="index.html">Domů</a> · <a href="support.html">Support</a> · <a href="terms.html">Terms</a></div>
+      <div><a href="index.html">Domů</a> · <a href="support.html">Support</a> · <a href="terms.html">Historické podmínky / Historical terms</a></div>
     </header>
     <h1>Privacy Policy / Zásady ochrany osobních údajů</h1>
-    <p style="color:var(--muted);">Poslední aktualizace / Last updated: <strong>2026-12-25</strong> • Správce: <strong>KeyONE STUDIO.DOX • Petr Petřík</strong> (<code>com.doxdock.app</code>) • Kontakt: <a href="mailto:petr@keyone.cz">petr@keyone.cz</a></p>
+    <p style="color:var(--muted);">Připravená aktualizace / Prepared revision: <strong>2026-12-26</strong> • Správce: <strong>KeyONE STUDIO.DOX • Petr Petřík</strong> (<code>com.doxdock.app</code>) • Kontakt: <a href="mailto:petr@keyone.cz">petr@keyone.cz</a></p>
 
-    <h2>Česky (EU / GDPR)</h2>
+    <aside role="note" style="border:1px solid #38bdf8;padding:14px;border-radius:8px;margin:16px 0;"><strong>Rozsah / Scope:</strong> Edice Mac App Store se připravuje k vydání. Přímý webový prodej není otevřen. <span lang="en">The Mac App Store edition is being prepared for release. Direct web sales are not open.</span></aside>
+
+    <h2>Česky</h2>
     <ol>
-      <li><strong>Žádný sběr osobních údajů ani telemetrie:</strong> DOX DOCK nesbírá, neukládá ani neodesílá na externí servery žádné osobní údaje, analytiku ani crash reporty.</li>
-      <li><strong>Lokální uložení dat:</strong> Složky (včetně zálohy <code>folders.json.bak</code>), nastavení vzhledu, jazyk a kryptograficky ověřený stav licence jsou uloženy výhradně lokálně v <code>~/Library/Application Support/DOX DOCK/</code> (datum zahájení zkušební doby v macOS Keychain).</li>
-      <li><strong>Mac App Store platby:</strong> Platby a předplatná zpracovává výhradně společnost Apple podle jejích zásad soukromí.</li>
-      <li><strong>Přímý prodej přes web:</strong> Fakturační údaje zpracovává příslušný platební poskytovatel. Aplikace ukládá a ověřuje pouze Ed25519 podepsaný licenční klíč <code>DOXD2-…</code>.</li>
-      <li><strong>Lokální skenování aplikací:</strong> Seznam nainstalovaných <code>.app</code> balíčků se čte pouze na disku za účelem zobrazení ikon, návrhů kategorií a spouštění aplikací.</li>
+      <li><strong>Místní zpracování v aplikaci:</strong> DOX DOCK zobrazuje a organizuje informace o aplikacích, například jejich názvy, cesty, ikony a údaje potřebné pro místní uspořádání. Aplikace používá tyto informace k zobrazení složek, návrhů kategorií a spuštění zvolených aplikací. Nevyžaduje odesílání seznamu aplikací ani obsahu složek na server vývojáře.</li>
+      <li><strong>Místní úložiště:</strong> Složky, nastavení a místní stav licence jsou uloženy v aplikačním úložišti macOS (Application Support pod složkou DOX DOCK; edice Mac App Store používá svůj sandbox). Může existovat doplňková záloha předchozího stavu. Konkrétní cesta se liší podle edice a systému.</li>
+      <li><strong>Nákupy v Mac App Storu:</strong> Připravovaná edice používá StoreKit k ověření nákupů a obnovení přístupu. Platbu, účet Apple a údaje transakce zpracovává Apple podle <a href="https://www.apple.com/legal/privacy/">svých zásad ochrany soukromí</a>. DOX DOCK nepřijímá platební kartu přímo. Místní stav přístupu nenahrazuje ověření nákupu. Tato edice nepoužívá webové klíče ani místní zkušební dobu.</li>
+      <li><strong>Diagnostika a služby systému:</strong> Funkce místní organizace aplikací nevyžaduje analytickou službu vývojáře. Apple a macOS mohou nezávisle zpracovávat provozní nebo diagnostické údaje podle nastavení uživatele a jejich vlastních zásad. Tato informace není tvrzením, že se na zařízení či při použití služeb Apple nikdy nezpracovávají osobní údaje.</li>
+      <li><strong>Direct Web a starší edice:</strong> Pro edici distribuovanou přímo byly připraveny místně ověřované podepsané licence a místní zkušební doba (s údajem v macOS Keychain). Nový webový prodej není otevřen. Případné další zpracování plateb nebo údajů při budoucím přímém prodeji bude popsáno před jeho zahájením. Starší podmínky se touto informací nemění.</li>
+      <li><strong>Webová stránka a podpora:</strong> Při návštěvě webu může jeho poskytovatel zpracovávat běžné údaje potřebné pro doručení a zabezpečení stránky. Pošlete-li e-mail podpoře, vývojář obdrží vaši adresu a údaje, které uvedete, za účelem vyřízení dotazu. Neposílejte hesla, klíče, účtenky ani jiné citlivé soubory, pokud nejsou pro konkrétní požadavek nezbytné. Dotazy k ochraně soukromí a uplatnění práv lze zaslat na výše uvedený kontakt.</li>
     </ol>
 
-    <h2>English (GDPR &amp; App Store Guideline 5.1.1)</h2>
-    <ol>
-      <li><strong>Zero Tracking or Telemetry:</strong> DOX DOCK does not collect, track, sell, or transmit personal data, analytics, or diagnostics.</li>
-      <li><strong>Local Storage Only:</strong> All folders, preferences, automatic backups (<code>folders.json.bak</code>), and HMAC-verified license state stay strictly on your Mac. The trial start timestamp is anchored in macOS Keychain.</li>
-      <li><strong>Mac App Store Purchases:</strong> Processed exclusively by Apple under Apple’s Privacy Policy.</li>
-      <li><strong>Direct Web Licenses:</strong> Billing data is processed by the checkout provider; the app stores and verifies only the Ed25519-signed license key.</li>
-      <li><strong>Local App Discovery:</strong> Installed <code>.app</code> bundles are inspected locally only to render icons, provide smart category suggestions, and launch apps you select.</li>
-    </ol>
+    <section lang="en" aria-labelledby="privacy-en">
+      <h2 id="privacy-en">English</h2>
+      <ol>
+        <li><strong>Local processing in the app:</strong> DOX DOCK organizes and displays information about apps, such as names, paths, icons and information needed for local organization. It uses this information to display folders, suggest categories and launch selected apps. These features do not require sending an app list or folder contents to a developer server.</li>
+        <li><strong>Local storage:</strong> Folders, preferences and local entitlement state are stored in the macOS Application Support location under DOX DOCK (the app sandbox for the Mac App Store edition). A supplementary previous folder snapshot may exist. The exact location varies by edition and system.</li>
+        <li><strong>Mac App Store purchases:</strong> The upcoming edition uses StoreKit to verify purchases and restore access. Apple processes payments, Apple Account information and transaction data under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. DOX DOCK does not accept payment cards directly. A local entitlement state is not a substitute for purchase verification. This edition does not use external license keys or a local trial.</li>
+        <li><strong>Diagnostics and system services:</strong> The local app organization feature does not require developer analytics. Apple and macOS may independently process operational or diagnostic data according to user settings and their own policies. This is not a claim that personal data is never processed on the device or through Apple services.</li>
+        <li><strong>Direct Web and legacy editions:</strong> Locally verified signed licenses and a local trial (with a timestamp in macOS Keychain) were prepared for direct distribution. New direct web sales are not open. Any further processing of payment or other data in future direct sales will be described before launch. This notice does not modify existing legacy terms.</li>
+        <li><strong>Website and support:</strong> The website host may process ordinary information necessary to deliver and secure the website. If you email support, the developer receives your email address and information you provide in order to respond to your request. Please avoid sending passwords, keys, receipts or other sensitive files unless necessary for a specific request. Privacy questions and requests to exercise your rights may be sent to the contact above.</li>
+      </ol>
+    </section>
   </div>
 </body>
 </html>
